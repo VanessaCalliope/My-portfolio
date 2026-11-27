@@ -10,6 +10,7 @@
 * CSS3
 * JavaScript
 * Git
+* Python
 
 ---
 
